@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Number of ads turned evil : 953
+=======
+Number of ads turned evil : 0
+>>>>>>> origin/main
